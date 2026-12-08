@@ -1,0 +1,15 @@
+node_modules/
+# contains credentials
+src/helper/env/.env.qa
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/test-result/
+/test-results/
+cucumber-report.html
+@rerun.txt
+index.html
+
+# Playwright
+/blob-report/
+/playwright/.auth/

@@ -1,0 +1,9 @@
+# Store all text files in the repository with LF line endings, on every machine
+* text=auto eol=lf
+
+# Binary files: never convert line endings
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.zip binary

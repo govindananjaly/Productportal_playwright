@@ -1,0 +1,32 @@
+{
+  "name": "product-portal-automation",
+  "version": "1.0.0",
+  "description": "Product Portal automation tests (Playwright, Cucumber, TypeScript)",
+  "scripts": {
+    "debug": "cross-env ENV=qa PWDEBUG=1 DEBUG=pw:api cucumber-js --config=config/cucumber.js",
+    "test:qa": "cross-env ENV=qa BROWSER_CHANNEL=msedge RECORD_VIDEO=false FORCE_COLOR=0 cucumber-js --config=config/cucumber.js -p login",
+    "test:createProduct": "node src/helper/report/run-and-report.js cross-env ENV=qa BROWSER_CHANNEL=msedge RECORD_VIDEO=false FORCE_COLOR=0 cucumber-js --config=config/cucumber.js -p createProduct",
+    "test": "cross-env ENV=qa FORCE_COLOR=0 cucumber-js --config=config/cucumber.js",
+    "posttest": "npm run report:execution",
+    "test:failed": "cucumber-js -p rerun @rerun.txt",
+    "report:execution": "ts-node src/helper/report/executionReport.ts"
+  },
+  "keywords": [
+    "cucumber",
+    "playwright",
+    "typescript",
+    "bdd"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.0.1",
+    "@playwright/test": "^1.35.0",
+    "@types/node": "^26.6.6",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.0.3",
+    "fs-extra": "^11.1.1",
+    "ts-node": "^10.9.1",
+    "winston": "^3.8.2"
+  }
+}

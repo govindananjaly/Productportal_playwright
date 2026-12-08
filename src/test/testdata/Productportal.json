@@ -1,0 +1,30 @@
+{
+  "app": {
+    "url": "https://pdpqa.traderjoes.com"
+  },
+  "user": {
+    "username": "svc_test@yopmail.com"
+    
+  },
+  "product": {
+    "name": "Tomato Sauce",
+    "specificationType": "Food & Beverages",
+    "description": "Test Desc",
+    "category": "DELI",
+    "categoryHierarchy": "DELI",
+    "categoryManager": "svc_pdp_automation@traderjoesco.onmicrosoft.com",
+    "productType": "New Everyday",
+    "requiredAttributes": ["Kosher", "Organic"],
+    "sellingPeriod": "Everyday",
+    "reasonForDevelopment": "Automation test",
+    "statusNotes": "note1, note2"
+  },
+  "vendor": {
+    "corporateName": "ProductPortal_Vendor01",
+    "firstName": "ProductPortalVendor_name01",
+    "lastName": "PDPVendor_lastname01",
+    "email": "productportaltestvendor09@yopmail.com",
+    "logistics": "Domestic",
+    "retailStructure": "NATIONAL"
+  }
+}
